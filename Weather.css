@@ -1,0 +1,103 @@
+/* Reset defaults */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+}
+
+/* Main container */
+.container {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 18px;
+  padding: 40px 35px;
+  width: 350px;
+  text-align: center;
+  color: #ffffff;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  transition: all 0.3s ease;
+}
+
+.container:hover {
+  transform: scale(1.03);
+}
+
+/* Input field */
+input[type="text"] {
+  width: 70%;
+  padding: 12px 15px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+  font-size: 16px;
+  color: #fff;
+  background: rgba(255, 255, 255, 0.1);
+  margin-bottom: 20px;
+  transition: 0.3s ease;
+}
+
+input[type="text"]:focus {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Button */
+button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(90deg, #00c6ff, #0072ff);
+  color: white;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background: linear-gradient(90deg, #0072ff, #00c6ff);
+  box-shadow: 0 0 15px rgba(0, 198, 255, 0.6);
+}
+
+/* Weather info */
+#weath {
+  font-size: 30px;
+  font-weight: 600;
+  margin-top: 25px;
+  color: #00c6ff;
+  text-shadow: 0 0 8px rgba(0, 198, 255, 0.6);
+}
+
+#wind, #hum {
+  font-size: 20px;
+  margin-top: 10px;
+  color: #e0e0e0;
+}
+
+/* Responsive */
+@media (max-width: 400px) {
+  .container {
+    width: 90%;
+    padding: 25px;
+  }
+
+  input[type="text"] {
+    width: 100%;
+  }
+}
+.ww{
+    border: 5px;
+    border-radius: 10px;
+    border-style: double;
+    padding: 60px;
+    border-color: whitesmoke;
+}
